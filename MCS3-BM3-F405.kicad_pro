@@ -60,12 +60,12 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -696,7 +693,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": null,
     "netclass_assignments": {
       "/STlink-BMprobe/ST-LINK.D+": [
         "USB_90Ohm_diff"
@@ -959,7 +956,7 @@
         "uuid": "187df4e0-df79-41f9-aa96-6168b723deb6"
       }
     ],
-    "used_designators": "#PWR916-917,J901",
+    "used_designators": "RN1301-1308,RN1401-1424,R612-640,#PWR916-917,J901,U602,U604-605",
     "variants": []
   },
   "sheets": [
@@ -974,10 +971,6 @@
     [
       "abc63dc7-921e-4a81-8da9-b9c517840540",
       "CAN_TR2"
-    ],
-    [
-      "b772fd14-d16e-4c51-8419-27b2888573f0",
-      "I2C_Flash"
     ],
     [
       "e14b3ea1-1833-47b9-bd28-86174ec44391",
@@ -1010,6 +1003,10 @@
     [
       "cf117ba5-a4e1-4d17-8206-23fd7117ea31",
       "User Space"
+    ],
+    [
+      "cbf52d77-7e5e-4407-a394-fae0466313c8",
+      "Resistor_array"
     ],
     [
       "6b306d50-10f6-4520-bb51-d29b32de8351",
